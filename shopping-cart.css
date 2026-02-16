@@ -1,0 +1,36 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items:center;
+  height: 100vh;
+  background: #f2f2f2;
+}
+[class="cart"]{
+  background: skyblue;
+  padding: 8em;
+  border-radius: 50px;
+  width: 350px; 
+}
+h1{
+  font-size: 24px;
+  text-align: center;
+  font-variant-caps: small-caps;
+}
+button{
+  float: right;
+  font-size: 18px;
+  border-radius: 5px;
+  padding: 5px;
+  border-style: ridge;
+  border-color: rgba(0,0,255,0.56);
+  background-color: rgba(0,0,255,0.56);
+  color: rgba(255,255,255,0.9);
+}
+[class="remove"]{
+  background-color: red;
+  border-color: red;
+  align-items: none;
+}
+p{
+  font-size: 20px;
+}
